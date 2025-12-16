@@ -9,14 +9,24 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "config": {
+        "googleMapsApiKey": "AIzaSyCSOswFI-ibLlWgwm3yHpW0c1Dk1gJagW8"
+      },
+      "supportsTablet": true,
+      "bundleIdentifier": "com.zunorick.mapsapp"
     },
     "android": {
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyDlzolH38OzP_wn6ubQtHg570o88saCsuo"
+        }
+      },
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.zunorick.mapsapp"
     },
     "web": {
       "bundler": "metro",
